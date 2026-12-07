@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-07T00:00:02.044Z",
+  "builtAt": "2026-12-07T00:05:02.177Z",
   "mode": "live",
-  "generatedAt": "2026-12-06T23:50:01.885Z",
-  "quotesGeneratedAt": "2026-12-07T00:00:01.919Z",
-  "heavyFingerprint": "{\"consensus\":\"2026-12-06T23:00:02.164854Z\",\"actuals\":\"2026-12-06T22:03:05.237161Z\",\"indicators\":\"2026-12-06T22:00:06.512Z\",\"holdcoNav\":\"2026-12-06T22:00:04.529Z\",\"sectorIndices\":\"2026-12-06T09:10:43.258Z\",\"sectorIndexDays\":250,\"rareEarth\":\"85442fd74de69ccb619a6d2b1062c7d9ee12bbac902d94ae2e1c1c116fbcfea3\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
+  "generatedAt": "2026-12-07T00:05:01.859Z",
+  "quotesGeneratedAt": "2026-12-07T00:05:01.859Z",
+  "heavyFingerprint": "{\"consensus\":\"2026-12-06T23:00:02.164854Z\",\"actuals\":\"2026-12-06T22:03:05.237161Z\",\"indicators\":\"2026-12-06T22:00:06.512Z\",\"holdcoNav\":\"2026-12-06T22:00:04.529Z\",\"sectorIndices\":\"2026-12-06T09:10:43.258Z\",\"sectorIndexDays\":250,\"rareEarth\":\"e9e7199c6d40e728ab13dd83e059f949912c4066fd546b84e4cc501de6b96fa9\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
   "note": "공개 정적 스냅샷입니다. 실시간 시세가 아니며 장중에도 빌드 시각 기준 지연 데이터입니다.",
   "sources": {
     "quote": {
-      "source": "mixed",
-      "updatedAt": "2026-12-06T23:49:59.445Z",
+      "source": "kiwoom",
+      "updatedAt": "2026-12-07T00:04:54.368Z",
       "status": "ok"
     },
     "actuals": {
