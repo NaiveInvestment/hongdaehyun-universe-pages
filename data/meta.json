@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-18T07:00:06.998Z",
+  "builtAt": "2026-12-18T07:05:03.932Z",
   "mode": "live",
-  "generatedAt": "2026-12-18T07:00:03.461Z",
-  "quotesGeneratedAt": "2026-12-18T07:00:03.461Z",
-  "heavyFingerprint": "{\"consensus\":\"2026-12-18T03:00:02.851372Z\",\"actuals\":\"2026-12-17T22:08:16.991711Z\",\"indicators\":\"2026-12-17T22:00:06.373Z\",\"holdcoNav\":\"2026-12-17T22:00:04.270Z\",\"sectorIndices\":\"2026-12-17T09:01:11.543Z\",\"sectorIndexDays\":250,\"rareEarth\":\"e4e03a49e83d4417e79b20ff4363d3d467cd603b190242cc83e390110ef0adbe\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
+  "generatedAt": "2026-12-18T07:05:03.052Z",
+  "quotesGeneratedAt": "2026-12-18T07:05:03.052Z",
+  "heavyFingerprint": "{\"consensus\":\"2026-12-18T03:00:02.851372Z\",\"actuals\":\"2026-12-17T22:08:16.991711Z\",\"indicators\":\"2026-12-18T07:00:10.507Z\",\"holdcoNav\":\"2026-12-18T07:00:06.715Z\",\"sectorIndices\":\"2026-12-17T09:01:11.543Z\",\"sectorIndexDays\":250,\"rareEarth\":\"582632838a9cd33a15d6c5244b8b76b1d557ff22072cc437ec5fea655a7cae68\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
   "note": "공개 정적 스냅샷입니다. 실시간 시세가 아니며 장중에도 빌드 시각 기준 지연 데이터입니다.",
   "sources": {
     "quote": {
       "source": "mixed",
-      "updatedAt": "2026-12-18T06:59:03.944Z",
+      "updatedAt": "2026-12-18T07:04:03.042Z",
       "status": "ok"
     },
     "actuals": {
@@ -26,7 +26,7 @@
     },
     "indicators": {
       "source": "한국은행 ECOS",
-      "updatedAt": "2026-12-17T22:00:06.373Z",
+      "updatedAt": "2026-12-18T07:00:10.507Z",
       "status": "ok"
     }
   },
