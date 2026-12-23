@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-23T00:40:02.529Z",
+  "builtAt": "2026-12-23T00:50:02.942Z",
   "mode": "live",
-  "generatedAt": "2026-12-23T00:05:02.188Z",
-  "quotesGeneratedAt": "2026-12-23T00:40:02.356Z",
-  "heavyFingerprint": "{\"consensus\":\"2026-12-22T23:00:05.171211Z\",\"actuals\":\"2026-12-22T22:03:20.780868Z\",\"indicators\":\"2026-12-22T22:00:08.417Z\",\"holdcoNav\":\"2026-12-22T22:00:05.852Z\",\"sectorIndices\":\"2026-12-22T12:02:51.499Z\",\"sectorIndexDays\":250,\"rareEarth\":\"06baa0ac7a6bf525cbdf3eeef02f6c93ebd627340850961244d4653071e890ec\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
+  "generatedAt": "2026-12-23T00:50:02.308Z",
+  "quotesGeneratedAt": "2026-12-23T00:50:02.308Z",
+  "heavyFingerprint": "{\"consensus\":\"2026-12-23T00:44:09.392540Z\",\"actuals\":\"2026-12-23T00:44:44.311295Z\",\"indicators\":\"2026-12-23T00:44:48.584Z\",\"holdcoNav\":\"2026-12-23T00:44:45.905Z\",\"sectorIndices\":\"2026-12-23T00:44:05.156Z\",\"sectorIndexDays\":250,\"rareEarth\":\"a454218fb375e96a8c86d24fb2c5849154acffb1fc929b9921218e8603f997d4\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
   "note": "공개 정적 스냅샷입니다. 실시간 시세가 아니며 장중에도 빌드 시각 기준 지연 데이터입니다.",
   "sources": {
     "quote": {
-      "source": "naver",
-      "updatedAt": "2026-12-23T00:02:02.818Z",
+      "source": "mixed",
+      "updatedAt": "2026-12-23T00:49:04.936Z",
       "status": "ok"
     },
     "actuals": {
       "source": "OpenDART",
-      "updatedAt": "2026-12-22T22:03:20.780868Z",
+      "updatedAt": "2026-12-23T00:44:44.311295Z",
       "status": "ok"
     },
     "consensus": {
       "source": "ConsenDB.xlsx",
-      "updatedAt": "2026-12-22T23:00:05.171211Z",
+      "updatedAt": "2026-12-23T00:44:09.392540Z",
       "status": "partial"
     },
     "indicators": {
       "source": "한국은행 ECOS",
-      "updatedAt": "2026-12-22T22:00:08.417Z",
+      "updatedAt": "2026-12-23T00:44:48.584Z",
       "status": "ok"
     }
   },
