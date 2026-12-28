@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-28T00:05:03.086Z",
+  "builtAt": "2026-12-28T00:10:04.738Z",
   "mode": "live",
-  "generatedAt": "2026-12-28T00:05:02.227Z",
-  "quotesGeneratedAt": "2026-12-28T00:05:02.227Z",
-  "heavyFingerprint": "{\"consensus\":\"2026-12-27T23:11:11.734426Z\",\"actuals\":\"2026-12-27T23:14:13.231289Z\",\"indicators\":\"2026-12-27T23:14:17.008Z\",\"holdcoNav\":\"2026-12-27T23:14:14.885Z\",\"sectorIndices\":\"2026-12-27T23:11:08.440Z\",\"sectorIndexDays\":250,\"rareEarth\":\"0768631d396c365ec1a3f370ba10949b9f3f9a1437fc6095da46fea285272333\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
+  "generatedAt": "2026-12-28T00:10:03.598Z",
+  "quotesGeneratedAt": "2026-12-28T00:10:03.598Z",
+  "heavyFingerprint": "{\"consensus\":\"2026-12-27T23:11:11.734426Z\",\"actuals\":\"2026-12-27T23:14:13.231289Z\",\"indicators\":\"2026-12-27T23:14:17.008Z\",\"holdcoNav\":\"2026-12-27T23:14:14.885Z\",\"sectorIndices\":\"2026-12-27T23:11:08.440Z\",\"sectorIndexDays\":250,\"rareEarth\":\"867b3370ae83ff84a3b75cfed03d6ac19373a9b4f5c5e3ff6dad8971271562a5\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
   "note": "공개 정적 스냅샷입니다. 실시간 시세가 아니며 장중에도 빌드 시각 기준 지연 데이터입니다.",
   "sources": {
     "quote": {
       "source": "mixed",
-      "updatedAt": "2026-12-28T00:04:08.664Z",
+      "updatedAt": "2026-12-28T00:09:08.670Z",
       "status": "ok"
     },
     "actuals": {
