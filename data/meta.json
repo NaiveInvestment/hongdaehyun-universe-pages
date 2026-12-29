@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-29T23:00:03.585Z",
+  "builtAt": "2026-12-29T23:05:02.726Z",
   "mode": "live",
-  "generatedAt": "2026-12-29T23:00:01.922Z",
-  "quotesGeneratedAt": "2026-12-29T23:00:01.922Z",
-  "heavyFingerprint": "{\"consensus\":\"2026-12-29T03:00:03.070495Z\",\"actuals\":\"2026-12-29T22:03:11.610828Z\",\"indicators\":\"2026-12-29T22:00:07.914Z\",\"holdcoNav\":\"2026-12-29T22:00:05.528Z\",\"sectorIndices\":\"2026-12-29T09:01:10.367Z\",\"sectorIndexDays\":250,\"rareEarth\":\"5ccd0bb297928b6f42c25bb71ab2b8f70772d0d1c203af0f45629d0936885dd5\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
+  "generatedAt": "2026-12-29T23:05:02.087Z",
+  "quotesGeneratedAt": "2026-12-29T23:05:02.087Z",
+  "heavyFingerprint": "{\"consensus\":\"2026-12-29T23:00:03.457088Z\",\"actuals\":\"2026-12-29T22:03:11.610828Z\",\"indicators\":\"2026-12-29T22:00:07.914Z\",\"holdcoNav\":\"2026-12-29T22:00:05.528Z\",\"sectorIndices\":\"2026-12-29T09:01:10.367Z\",\"sectorIndexDays\":250,\"rareEarth\":\"b428c5c53235d8d17764a33fd7c40a1fd6ab80fbe71f7ce3e063fe9a3685c883\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
   "note": "공개 정적 스냅샷입니다. 실시간 시세가 아니며 장중에도 빌드 시각 기준 지연 데이터입니다.",
   "sources": {
     "quote": {
-      "source": "naver",
-      "updatedAt": "2026-12-29T22:53:24.809Z",
+      "source": "mixed",
+      "updatedAt": "2026-12-29T23:04:57.124Z",
       "status": "ok"
     },
     "actuals": {
@@ -21,7 +21,7 @@
     },
     "consensus": {
       "source": "ConsenDB.xlsx",
-      "updatedAt": "2026-12-29T03:00:03.070495Z",
+      "updatedAt": "2026-12-29T23:00:03.457088Z",
       "status": "partial"
     },
     "indicators": {
