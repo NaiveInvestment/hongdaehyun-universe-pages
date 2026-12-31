@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-31T06:15:02.254Z",
+  "builtAt": "2026-12-31T06:20:02.236Z",
   "mode": "live",
   "generatedAt": "2026-12-31T03:05:02.008Z",
-  "quotesGeneratedAt": "2026-12-31T06:15:02.063Z",
+  "quotesGeneratedAt": "2026-12-31T06:20:02.044Z",
   "heavyFingerprint": "{\"consensus\":\"2026-12-31T03:00:02.834088Z\",\"actuals\":\"2026-12-30T22:03:09.375094Z\",\"indicators\":\"2026-12-30T22:00:06.304Z\",\"holdcoNav\":\"2026-12-30T22:00:04.032Z\",\"sectorIndices\":\"2026-12-30T09:01:11.537Z\",\"sectorIndexDays\":250,\"rareEarth\":\"37992b4d2abda89a8aed1c4c0a5284b89079e3271495ebd3865b6ecd647353be\",\"stockCount\":149,\"mode\":\"live\",\"assets\":[\"2ee63afb064bd5bf\",\"5f97789dc6bbb116\",\"d85dab727a2f3492\",\"d65bdffeb6eab459\",\"aae868675610d238\"],\"outputLogic\":[\"9d449725ca8020a2\",\"523f8640829facf5\",\"44385d95a3f91ba0\",\"e5af8939119304a6\",\"cb088fbf21ab4691\",\"1f644e46281e4fc8\",\"10188dd04ff35364\",\"4ee0116cb7572b03\",\"76ad2e7d5e745b7a\"]}",
   "stockCount": 149,
   "realtime": false,
